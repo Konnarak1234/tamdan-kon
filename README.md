@@ -13,7 +13,7 @@
 1. **Tamdan-Kon Firmware**   
 ![](assets/tamdan-kon-firmware.jpg)
 
-2. **Tamdan-Application**   
+2. **Tamdan-Kon Application**   
 ![](assets/parent_map_view.png)
 ![](assets/eta.png)
 ![](assets/attendance.png)
