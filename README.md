@@ -6,6 +6,9 @@
 - Mobile App: [tamdan-kon-mobile-flutter](https://github.com/Konnarak1234/tamdan-kon-mobile-flutter)
 - Firmware: [tamdan-kon-firmware](https://github.com/Konnarak1234/tamdan-kon-firmware)
 
+## System demo
+![](assets/project_demo.gif)
+
 ## System architecture diagram
 ![](assets/tamdan-kon-design.png)
 
