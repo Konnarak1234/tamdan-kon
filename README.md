@@ -5,6 +5,7 @@
 - Backend API: [tamdan-kon-general-api](https://github.com/Konnarak1234/tamdan-kon-general-api)
 - Mobile App: [tamdan-kon-mobile-flutter](https://github.com/Konnarak1234/tamdan-kon-mobile-flutter)
 - Firmware: [tamdan-kon-firmware](https://github.com/Konnarak1234/tamdan-kon-firmware)
+- Capstone Document: [document](https://github.com/Konnarak1234/tamdan-kon/blob/main/Tamdan-Kon-Capstone-Document.pdf)
 
 ## System demo
 ![](assets/project_demo.gif)
